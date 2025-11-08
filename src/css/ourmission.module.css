@@ -1,0 +1,158 @@
+/* Ourmission.module.css */
+
+/* Base styles (desktop-first) */
+.our-mission {
+  padding: 4rem 6rem;
+  background-color: #f9f9f9;
+}
+
+.mission-header {
+  text-align: left;
+  margin-bottom: 3rem;
+}
+
+.mission-header .title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.mission-header p {
+  font-size: 1.2rem;
+  line-height: 2rem;
+  color: #333;
+}
+
+.accordion-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.accordion-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: box-shadow 0.3s;
+}
+
+.accordion-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.3rem;
+  background-color: #eee;
+  border: none;
+  width: 100%;
+  text-align: left;
+}
+
+.accordion-header.active {
+  background-color: #ddd;
+}
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.accordion-body.open {
+  max-height: 1000px; /* enough for all content */
+  transition: max-height 0.6s ease;
+}
+
+.accordion-content {
+  display: flex;
+  padding: 1.5rem 2rem;
+  gap: 2rem;
+}
+
+.accordion-left,
+.accordion-right {
+  flex: 1;
+}
+
+.accordion-left ul {
+  line-height: 2.5rem;
+  list-style-type: square;
+  padding-left: 1.5rem;
+  color: #000;
+}
+
+.accordion-right p {
+  line-height: 2rem;
+  color: #333;
+}
+
+/* Tablet: 768px and below */
+@media (max-width: 1024px) {
+  .our-mission {
+    padding: 3rem 4rem;
+  }
+
+  .mission-header .title {
+    font-size: 2.2rem;
+  }
+
+  .mission-header p {
+    font-size: 1.1rem;
+  }
+
+  .accordion-header {
+    font-size: 1.2rem;
+    padding: 0.8rem 1.5rem;
+  }
+
+  .accordion-content {
+    flex-direction: column;
+    padding: 1rem 1.5rem;
+  }
+}
+
+/* Mobile: 767px and below */
+@media (max-width: 767px) {
+  .our-mission {
+    padding: 2rem 1.5rem;
+  }
+
+  .mission-header {
+    text-align: center;
+  }
+
+  .mission-header .title {
+    font-size: 1.8rem;
+  }
+
+  .mission-header p {
+    font-size: 1rem;
+  }
+
+  .accordion-header {
+    font-size: 1.1rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .accordion-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .accordion-left ul {
+    line-height: 2rem;
+    font-size: 0.95rem;
+  }
+
+  .accordion-right p {
+    font-size: 0.95rem;
+    line-height: 1.8rem;
+  }
+}

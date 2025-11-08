@@ -1,0 +1,133 @@
+
+ /* footer */
+ .footer {
+    background-color: #1f2937;
+     /* gray-900 */
+    border-top: 1px solid #374151; /* gray-800 */
+    padding: 3rem 0;
+    color: #9ca3af; /* gray-400 */
+  }
+  
+  .footercontainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+  
+  .footergrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  
+
+  
+
+
+
+  .footerbrand {
+    max-width: 300px;
+  }
+  
+  .footertitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    background: linear-gradient(to right, #c084fc, #9333ea); /* from-purple-400 to-purple-600 */
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 1rem;
+  }
+  
+  .footerdescription {
+    color: #9ca3af;
+  }
+  
+  .footerheading {
+    color: #9ca3af;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-transform: capitalize;
+  }
+  
+  .footerlist {
+    list-style: none;
+    line-height: 1.6rem;
+margin: 0;
+padding: 0;
+ 
+  }
+  
+  .footerlink {
+    color: #9ca3af;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  
+  .footerlink:hover {
+    color: #ffffff;
+  }
+  
+  
+  
+
+
+
+
+  .footerbottom {
+  /* border-top: 1px solid rgba(255, 255, 255, 0.08); */
+  margin-top: 3rem;
+  padding-top: 2rem;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+/* Logo in the center */
+.footerlogo img {
+  width: 120px;
+  height: auto;
+  margin: 0 auto 1rem;
+  display: block;
+  filter: brightness(0) invert(1); /* makes white logo stand out on dark bg */
+  transition: transform 0.3s ease;
+}
+
+.footerlogo img:hover {
+  transform: scale(1.05);
+}
+
+/* Social media icons inline */
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.socialIcons a {
+  color: #9ca3af;
+  font-size: 1.25rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #a855f7; /* purple hover effect */
+  transform: translateY(-3px);
+}
+
+  
+
+    
+  @media (min-width: 768px) {
+    .footergrid {
+      grid-template-columns: repeat(2, 1fr);
+      align-items:start;
+    }
+    .footergrid > div:last-child {
+      justify-self: end;
+      text-align: left;
+    }
+  
+  }
